@@ -17,7 +17,7 @@ the program runs.
 
 ## Technologies
 
-Python 3.10 or newer, Tkinter/ttk (screens), Matplotlib (charts), `csv` and `json` (files),
+Python 3.10 or newer, Tkinter/ttk (screens), Matplotlib (charts), `csv` and `json` (file),
 `unittest` (tests), Git and GitHub.
 
 ## The three modules
