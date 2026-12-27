@@ -11,7 +11,7 @@ the program runs.
 ## Objectives
 
 - Show each step of turning a virtual address into a physical address.
-- Make the difference between a TLB miss and a page fault lear.
+- Make the difference between a TLB miss and a page fault ler.
 - Compare FIFO, LRU, Oimal and Clock on the same input.
 - Show that more memory can cause more page faults, and explain why.
 
